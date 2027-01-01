@@ -1,239 +1,220 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us — HarborLink Partners</title>
-<meta name="description" content="About HarborLink Partners — the port-solutions team of Solomon Kin LLC and REALAiiD, bridging maritime operations with digital identity innovation.">
-<link rel="canonical" href="https://www.harborlinkpartners.com/about.html">
-    <style>
-        :root {
-            --navy: #0a3d62;
-            --blue: #1e90ff;
-            --light: #f8f9fa;
-        }
-        body { 
-            font-family: 'Segoe UI', system-ui, sans-serif; 
-            margin: 0; 
-            padding: 0; 
-            color: #333; 
-            line-height: 1.7;
-        }
-        header { 
-            background: linear-gradient(135deg, var(--navy), var(--blue)); 
-            color: white; 
-            padding: 1.5rem 0; 
-            text-align: center; 
-            position: sticky; 
-            top: 0; 
-            z-index: 100;
-        }
-        nav { 
-            background: #222; 
-            padding: 1rem; 
-            text-align: center;
-        }
-        nav a { 
-            color: white; 
-            margin: 0 1.2rem; 
-            text-decoration: none; 
-            font-weight: 500;
-        }
-        .hero { 
-            background: linear-gradient(rgba(10,61,98,0.85), rgba(30,144,255,0.75)), 
-                        url('https://via.placeholder.com/1920x600?text=HarborLink+Partners') center/cover;
-            color: white; 
-            padding: 5rem 2rem; 
-            text-align: center;
-        }
-        .section { 
-            padding: 5rem 2rem; 
-            max-width: 1200px; 
-            margin: auto;
-        }
-        .content { 
-            background: white; 
-            padding: 3rem; 
-            border-radius: 12px; 
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        }
-        h1, h2, h3 { color: var(--navy); }
-        .grid { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); 
-            gap: 2.5rem; 
-            margin-top: 3rem;
-        }
-        .card { 
-            background: var(--light); 
-            padding: 2rem; 
-            border-radius: 10px; 
-            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
-        }
-        footer { 
-            background: #111; 
-            color: #ccc; 
-            padding: 4rem 2rem 2rem; 
-            text-align: center;
-        }
-        .footer-links { 
-            display: flex; 
-            flex-wrap: wrap; 
-            justify-content: center; 
-            gap: 1.5rem; 
-            margin: 2rem 0;
-        }
-        .footer-links a { 
-            color: #ccc; 
-            text-decoration: none;
-        }
-        .btn { 
-            background: var(--blue); 
-            color: white; 
-            padding: 1rem 2rem; 
-            border-radius: 6px; 
-            text-decoration: none; 
-            display: inline-block;
-            margin: 1rem 0.5rem;
-        }
-    </style>
-    <meta property="og:title" content="About Us — HarborLink Partners">
-    <meta property="og:description" content="About HarborLink Partners — the port-solutions team of Solomon Kin LLC and REALAiiD, bridging maritime operations with digital identity innovation.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.harborlinkpartners.com/about.html">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="About Us — HarborLink Partners">
-    <meta name="twitter:description" content="About HarborLink Partners — the port-solutions team of Solomon Kin LLC and REALAiiD, bridging maritime operations with digital identity innovation.">
-    <link rel="icon" type="image/png" href="HarborLinkPartners1.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.className += " js";</script>
+<title>About HarborLink Partners | A Solomon Kin LLC Company</title>
+<meta name="description" content="HarborLink Partners is the port & maritime trade name of Solomon Kin LLC (est. 2018, Philadelphia) — a minority-owned small business and awarded PhilaPort contractor.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://harborlinkpartners.com/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HarborLink Partners">
+<meta property="og:title" content="About HarborLink Partners | A Solomon Kin LLC Company">
+<meta property="og:description" content="HarborLink Partners is the port & maritime trade name of Solomon Kin LLC (est. 2018, Philadelphia) — a minority-owned small business and awarded PhilaPort contractor.">
+<meta property="og:url" content="https://harborlinkpartners.com/about.html">
+<meta property="og:image" content="https://harborlinkpartners.com/HarborLinkPartners1.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="About HarborLink Partners | A Solomon Kin LLC Company">
+<meta name="twitter:description" content="HarborLink Partners is the port & maritime trade name of Solomon Kin LLC (est. 2018, Philadelphia) — a minority-owned small business and awarded PhilaPort contractor.">
+<meta name="twitter:image" content="https://harborlinkpartners.com/HarborLinkPartners1.png">
+<link rel="icon" type="image/png" href="HarborLinkPartners1.png">
+<link rel="apple-touch-icon" href="HarborLinkPartners1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "HarborLink Partners",
-  "url": "https://www.harborlinkpartners.com/",
-  "telephone": "+1-267-326-0268",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1880 John F. Kennedy Blvd, Suite 104 PMB 1126",
-    "addressLocality": "Philadelphia",
-    "addressRegion": "PA",
-    "postalCode": "19103",
-    "addressCountry": "US"
-  },
-  "parentOrganization": {
-    "@type": "Organization",
-    "name": "Solomon Kin LLC",
-    "url": "https://solomonkinllc.com/"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://harborlinkpartners.com/#organization",
+      "name": "HarborLink Partners",
+      "url": "https://harborlinkpartners.com/",
+      "logo": "https://harborlinkpartners.com/HarborLinkPartners1.png",
+      "description": "Port & maritime equipment supply arm of Solomon Kin LLC \u2014 forklifts and material-handling equipment for ports, terminals and government buyers.",
+      "email": "solomonkinllc@gmail.com",
+      "telephone": "+1-267-326-0268",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1880 John F. Kennedy Blvd, Suite 104 PMB 1126",
+        "addressLocality": "Philadelphia",
+        "addressRegion": "PA",
+        "postalCode": "19103",
+        "addressCountry": "US"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "UEI",
+        "value": "H8YDYLEK6283"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Solomon Kin LLC",
+        "url": "https://solomonkinllc.com/",
+        "foundingDate": "2018"
+      }
+    }
+  ]
 }
 </script>
 </head>
 <body>
-
-    <!-- HEADER -->
-    <header>
-        <h1>HarborLink Partners</h1>
-        <p><strong>Port Solutions by Solomon Kin LLC &amp; <a href="https://realaiid.com/">REALAiiD</a>, Inc.</strong></p>
-    </header>
-
-    <!-- NAV -->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="services.html">Solutions</a>
-        <a href="philaport.html">PhilaPort Project</a>
-        <a href="capabilities.html">Capabilities</a>
-        <a href="contact.html">Contact</a>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="topstrip">
+  <div class="wrap">
+    <span>UEI&nbsp;<span class="mono">H8YDYLEK6283</span>&nbsp;&middot;&nbsp;A Solomon Kin LLC Company</span>
+    <span><a href="tel:+12673260268">(267) 326-0268</a>&nbsp;&middot;&nbsp;<a href="mailto:solomonkinllc@gmail.com">solomonkinllc@gmail.com</a></span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="HarborLink Partners — home">
+      <img src="HarborLinkPartners1.png" alt="HarborLink Partners anchor logo" width="784" height="1168">
+      <span class="brand-text">
+        <span class="bt-name">Harbor<span>Link</span> Partners</span>
+        <span class="bt-sub">Port Solutions &middot; Solomon Kin LLC</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="#9fdcf5" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html" aria-current="page">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="past-performance.html">Past Performance</a></li>
+<li><a href="capability-statement.html">Capability Statement</a></li>
+<li><a href="register.html">Register</a></li>
+<li><a href="login.html">Sign In</a></li>
+<li><a class="nav-cta" href="contact.html">Procurement Gateway</a></li>
+      </ul>
     </nav>
-
-    <!-- HERO -->
-    <section class="hero">
-        <h2>Who We Are</h2>
-        <p style="font-size:1.4rem; max-width:900px; margin:2rem auto;">
-            Bridging Maritime Operations and Digital Identity Innovation
-        </p>
-    </section>
-
-    <!-- MAIN CONTENT -->
-    <section class="section">
-        <div class="content">
-            <h2>About HarborLink Partners</h2>
-            <p>
-                HarborLink Partners is the specialized Port Solutions division of <strong>Solomon Kin LLC</strong> and <strong>REALAiiD, Inc.</strong>. 
-                We combine deep maritime operational expertise with cutting-edge IT infrastructure and digital identity technologies to deliver secure, efficient, and future-ready solutions for modern cruise terminals and port facilities.
-            </p>
-
-            <h2>The REALAiiD Digital Identity Ecosystem</h2>
-            <p>
-                At the core of our innovation is the <strong>Bureau of Digital Identity</strong> — powered by REALAiiD, Inc. 
-                This secure, privacy-first digital wallet ecosystem allows individuals and organizations to manage verified digital credentials with military-grade security and seamless interoperability.
-            </p>
-
-            <div class="grid">
-                <div class="card">
-                    <h3>Bureau of Digital Identity</h3>
-                    <p>If you load your verified credentials (bridges) into your REALAiiD Wallet, you can:</p>
-                    <ul>
-                        <li>Instantly authenticate at port security checkpoints using biometric + digital credential verification</li>
-                        <li>Streamline crew and contractor access control with role-based permissions</li>
-                        <li>Enable contactless passenger embarkation and debarkation</li>
-                        <li>Securely share TWIC, passport, visa, and maritime certifications</li>
-                        <li>Receive real-time operational clearances and digital boarding passes</li>
-                        <li>Maintain a verifiable audit trail for compliance and incident response</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h3>Our Maritime Focus</h3>
-                    <p>We specialize in helping ports like PhilaPort implement secure digital identity systems that reduce wait times, enhance security, and improve the overall passenger and crew experience while meeting strict maritime regulations.</p>
-                </div>
-            </div>
-
-            <h2>Our Combined Strengths</h2>
-            <div class="grid">
-                <div class="card">
-                    <h3>Solomon Kin LLC</h3>
-                    <p>Brings extensive experience in travel, luxury services, media, and passenger experience design — ensuring our solutions are not only secure but also elegant and user-friendly.</p>
-                </div>
-                <div class="card">
-                    <h3>REALAiiD, Inc.</h3>
-                    <p>Delivers advanced IT infrastructure, cybersecurity, IoT, and digital identity platforms that power the technical backbone of modern port operations.</p>
-                </div>
-            </div>
-
-            <p style="margin-top:3rem; font-size:1.1rem;">
-                Together, we offer a rare blend of real-world cruise port operational knowledge and next-generation digital identity technology. 
-                This positions us uniquely to support the PhilaPort Cruise Terminal during its critical construction and ramp-up phase.
-            </p>
+  </div>
+</header>
+<main id="main">
+<div class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; About</p>
+    <span class="eyebrow on-dark">About HarborLink Partners</span>
+    <h1>The port &amp; maritime arm of Solomon Kin LLC</h1>
+    <p class="lede">HarborLink Partners exists for one reason: to give ports, terminals, and government buyers a prime contractor built specifically for equipment work at the water's edge — backed by the full weight of Solomon Kin LLC.</p>
+  </div>
+</div>
+<section aria-labelledby="story-h">
+  <div class="wrap">
+    <div class="grid grid-2" style="align-items:start">
+      <div class="prose reveal">
+        <span class="eyebrow">Our Story</span>
+        <h2 id="story-h">Built in Philadelphia, pointed at the waterfront</h2>
+        <p><strong>Solomon Kin LLC</strong> is a Philadelphia government-contracting company established in 2018 — a minority-owned small business that competes as prime contractor on equipment and supply solicitations across federal, state, and local government.</p>
+        <p><strong>HarborLink Partners</strong> is the company's port &amp; maritime trade name (a Pennsylvania DBA of Solomon Kin LLC), created to carry that contracting discipline into port work: equipment supply, forklifts and material handling, and the sourcing and delivery coordination that terminal operations depend on.</p>
+        <p>The brand's founding proof came quickly. In December 2026, HarborLink Partners was <strong>awarded PhilaPort IFB #26-152-P</strong> — a $333,745.00 contract to supply port equipment for the Port of Philadelphia. That award, earned in open competition, is the standard every HarborLink engagement is measured against.</p>
+        <p>HarborLink contracts are Solomon Kin LLC contracts: the same legal entity, the same UEI, the same accountability — presented under the name that speaks to the work.</p>
+      </div>
+      <div class="reveal">
+        <div class="card" style="margin-bottom:22px">
+          <h3>Company Data</h3>
+          <table class="data" aria-label="Company data">
+            <tr><th scope="row">Legal Entity</th><td>Solomon Kin LLC</td></tr>
+            <tr><th scope="row">Trade Name</th><td>HarborLink Partners (PA DBA)</td></tr>
+            <tr><th scope="row">Established</th><td>2018 — Pennsylvania</td></tr>
+            <tr><th scope="row">UEI</th><td class="mono">H8YDYLEK6283</td></tr>
+            <tr><th scope="row">Ownership</th><td>Minority-owned small business</td></tr>
+            <tr><th scope="row">Principal</th><td>Nehemiah M. Brown, Sole Member</td></tr>
+            <tr><th scope="row">Office</th><td>1880 John F. Kennedy Blvd, Suite 104 PMB 1126, Philadelphia, PA 19103</td></tr>
+            <tr><th scope="row">Phone</th><td>(267) 326-0268</td></tr>
+            <tr><th scope="row">Email</th><td>solomonkinllc@gmail.com</td></tr>
+          </table>
         </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="services.html">Solutions</a>
-            <a href="philaport.html">PhilaPort Project</a>
-            <a href="capabilities.html">Capabilities Statement</a>
-            <a href="iam.html">Identity &amp; Access Management</a>
-            <a href="security.html">Security Systems</a>
-            <a href="infrastructure.html">IT Infrastructure</a>
-            <a href="passenger.html">Passenger Experience</a>
-            <a href="compliance.html">Compliance &amp; Certifications</a>
-            <a href="resources.html">Resources</a>
-            <a href="contact.html">Contact Us</a>
-            <a href="privacy.html">Privacy Policy</a>
-            <a href="terms.html">Terms of Service</a>
+        <div class="card">
+          <h3>Why a separate brand?</h3>
+          <p>Port work runs on its own vocabulary, its own buyers, and its own operating tempo. HarborLink gives procurement officers a door built for that world — while every contract behind the door is performed by Solomon Kin LLC, with its registrations, supplier network, and contracting record.</p>
         </div>
-        
-        <p>&copy; 2026 HarborLink Partners — Port Solutions by Solomon Kin LLC &amp; REALAiiD, Inc.</p>
-        <p>Philadelphia, Pennsylvania | Supporting the PhilaPort Cruise Terminal</p>
-        <p>
-            <a href="mailto:procurement@harborlinkpartners.com" style="color:#1e90ff;">procurement@harborlinkpartners.com</a>
-        </p>
-    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band-paper2" aria-labelledby="parent-h">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Parent Company</span>
+      <h2 id="parent-h">Solomon Kin LLC</h2>
+      <p>Solomon Kin LLC is a diversified Philadelphia company: government contracting led by its heavy-equipment practice, a Japan operations desk led by Managing Director Michael Brown, and the REALAiiD innovation program. HarborLink Partners is its port &amp; maritime face.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card reveal"><h3>Government Contracting</h3><p>Prime-contractor bidding on equipment and supply solicitations nationwide, with a supplier bench built deal by deal from established, verified firms.</p></article>
+      <article class="card reveal"><h3>Heavy Equipment Practice</h3><p>Forklifts, material handling, and heavy machinery are the company's lead lane — the practice HarborLink carries into port and terminal work.</p></article>
+      <article class="card reveal"><h3>Philadelphia Roots</h3><p>Headquartered on John F. Kennedy Boulevard in Center City Philadelphia — minutes from the Port of Philadelphia's terminals on the Delaware River.</p></article>
+    </div>
+    <div class="cta-band reveal" style="margin-top:44px">
+      <div>
+        <h2>Work with the port team</h2>
+        <p>Buyers, suppliers, and teaming partners reach the same desk through the procurement gateway.</p>
+      </div>
+      <a class="btn btn-gold" href="contact.html">Procurement Gateway</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="HarborLinkPartners1.png" alt="HarborLink Partners anchor logo" loading="lazy" width="784" height="1168">
+        <p>The port &amp; maritime arm of Solomon Kin LLC — equipment supply, material handling, and contract delivery for ports and government buyers.</p>
+      </div>
+      <nav aria-label="Site pages">
+        <h4>HarborLink</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services &amp; Capabilities</a></li>
+          <li><a href="past-performance.html">Past Performance</a></li>
+          <li><a href="capability-statement.html">Capability Statement</a></li>
+          <li><a href="contact.html">Procurement Gateway</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Solomon Kin network">
+        <h4>Solomon Kin Network</h4>
+        <ul>
+          <li><a href="https://solomonkinllc.com/" rel="noopener">Solomon Kin LLC</a></li>
+          <li><a href="https://solomonkinrecords.com/" rel="noopener">Solomon Kin Records</a></li>
+          <li><a href="https://realaiid.com/" rel="noopener">REALAiiD</a></li>
+          <li><a href="https://castaistars.com/" rel="noopener">Cast AI Stars</a></li>
+          <li><a href="https://kinrealmpictures.com/" rel="noopener">KinRealm Pictures</a></li>
+          <li><a href="https://kinyellow.com/" rel="noopener">Kin Yellow</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Procurement Desk</h4>
+        <ul class="footer-contact">
+          <li><span aria-hidden="true">&#9993;</span><a href="mailto:solomonkinllc@gmail.com">solomonkinllc@gmail.com</a></li>
+          <li><span aria-hidden="true">&#9742;</span><a class="mono" href="tel:+12673260268">(267) 326-0268</a></li>
+          <li><span aria-hidden="true">&#9873;</span><span>1880 John F. Kennedy Blvd, Suite 104 PMB 1126, Philadelphia, PA 19103</span></li>
+          <li><span aria-hidden="true">&#9670;</span><span>UEI <span class="mono">H8YDYLEK6283</span></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="fb-legal">HarborLink Partners is the port &amp; maritime trade name (DBA) of Solomon Kin LLC, a Pennsylvania limited liability company established in 2018. Solomon Kin LLC is a minority-owned small business.</span>
+      <span>&copy; <span id="year">2026</span> Solomon Kin LLC. All rights reserved.</span>
+    </div>
+  </div>
 </footer>
+<script src="assets/site.js"></script>
 
+<!--SK-NETWORK-BAND-->
+<aside class="sknb" aria-label="The Solomon Kin Network">
+<style>.sknb{margin:0;padding:28px 16px 32px;border-top:1px solid rgba(140,140,140,.35);text-align:center;font-family:inherit;box-sizing:border-box}.sknb *{box-sizing:border-box}.sknb-title{font-size:12px;letter-spacing:.30em;text-transform:uppercase;font-weight:600;opacity:.72;margin:0 0 6px}.sknb-sub{font-size:12.5px;opacity:.62;margin:0 0 18px}.sknb-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 12px;max-width:1120px;margin:0 auto}.sknb-tile{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:inherit;width:106px}.sknb-chip{display:flex;align-items:center;justify-content:center;width:98px;height:58px;background:#ffffff;border:1px solid rgba(120,120,120,.35);border-radius:10px;padding:7px;transition:transform .15s ease,box-shadow .15s ease}.sknb-tile:hover .sknb-chip,.sknb-tile:focus .sknb-chip{transform:translateY(-2px);box-shadow:0 5px 16px rgba(0,0,0,.20)}.sknb-chip img{max-width:100%;max-height:100%;object-fit:contain;display:block}.sknb-word{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:12.5px;line-height:1.3;text-align:center;padding:0 2px}.sknb-name{font-size:10.5px;letter-spacing:.03em;line-height:1.35;opacity:.85;text-align:center}</style>
+<p class="sknb-title">The Solomon Kin Network</p>
+<p class="sknb-sub">One family of brands — visit our sister companies.</p>
+<div class="sknb-row"><a class="sknb-tile" href="https://www.solomonkinllc.com/" aria-label="Solomon Kin LLC"><span class="sknb-chip"><img src="https://www.solomonkinllc.com/assets/solomon-kin-seal.png" alt="Solomon Kin LLC logo" loading="lazy"></span><span class="sknb-name">Solomon Kin LLC</span></a><a class="sknb-tile" href="https://www.solomonkinrecords.com/" aria-label="Solomon Kin Records"><span class="sknb-chip"><span class="sknb-word" style="color:#14213d">Solomon Kin Records</span></span><span class="sknb-name">Solomon Kin Records</span></a><a class="sknb-tile" href="https://solomonkinconstruction.com/" aria-label="Solomon Kin Construction"><span class="sknb-chip"><img src="https://solomonkinconstruction.com/favicon.svg" alt="Solomon Kin Construction logo" loading="lazy"></span><span class="sknb-name">Solomon Kin Construction</span></a><a class="sknb-tile" href="https://realaiid.com/" aria-label="REALAiiD"><span class="sknb-chip"><img src="https://realaiid.com/RealAiIDlogo.png" alt="REALAiiD logo" loading="lazy"></span><span class="sknb-name">REALAiiD</span></a><a class="sknb-tile" href="https://realaimachines.com/" aria-label="REALAi Machines"><span class="sknb-chip"><img src="https://realaimachines.com/AIM.png" alt="REALAi Machines logo" loading="lazy"></span><span class="sknb-name">REALAi Machines</span></a><a class="sknb-tile" href="https://realaiterravc.com/" aria-label="REALAi Terra"><span class="sknb-chip"><img src="https://realaiterravc.com/terra-mark.svg" alt="REALAi Terra logo" loading="lazy"></span><span class="sknb-name">REALAi Terra</span></a><a class="sknb-tile" href="https://aiipvb.com/" aria-label="AI-IPVB"><span class="sknb-chip"><img src="https://aiipvb.com/favicon.svg" alt="AI-IPVB logo" loading="lazy"></span><span class="sknb-name">AI-IPVB</span></a><a class="sknb-tile" href="http://castaistars.com/" aria-label="Cast AI Stars"><span class="sknb-chip"><img src="http://castaistars.com/castaistars.png" alt="Cast AI Stars logo" loading="lazy"></span><span class="sknb-name">Cast AI Stars</span></a><a class="sknb-tile" href="https://kinrealmpictures.com/" aria-label="KinRealm Pictures"><span class="sknb-chip"><img src="https://kinrealmpictures.com/assets/kinrealm-logo.svg" alt="KinRealm Pictures logo" loading="lazy"></span><span class="sknb-name">KinRealm Pictures</span></a><a class="sknb-tile" href="https://kinyellow.com/" aria-label="Kin Yellow"><span class="sknb-chip"><img src="https://kinyellow.com/favicon.svg" alt="Kin Yellow logo" loading="lazy"></span><span class="sknb-name">Kin Yellow</span></a><a class="sknb-tile" href="https://gcjcoffee.com/" aria-label="Global Citizen Joe"><span class="sknb-chip"><span class="sknb-word" style="color:#3e2723">Global Citizen Joe</span></span><span class="sknb-name">Global Citizen Joe</span></a><a class="sknb-tile" href="https://tbblusa.org/" aria-label="Thin Black &amp; Brown Lines USA"><span class="sknb-chip"><img src="https://tbblusa.org/tbblusalogo.png" alt="Thin Black &amp; Brown Lines USA logo" loading="lazy"></span><span class="sknb-name">Thin Black &amp; Brown Lines USA</span></a></div>
+</aside>
+<!--/SK-NETWORK-BAND-->
 </body>
 </html>
